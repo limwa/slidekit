@@ -1,4 +1,4 @@
-import type { Html } from "@effect/ui/html"
+import type { Html } from "effect/ui/html"
 
 export const Eyebrow = <M>(h: Html.H<M>, text: string) =>
   h.p.class("font-mono text-[28px] font-medium tracking-[0.2em] text-accent uppercase").children(text)

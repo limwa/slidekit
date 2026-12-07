@@ -1,5 +1,5 @@
-import { Router } from "@effect/ui"
-import { BrowserHost, BrowserRouter } from "@effect/ui/html"
+import { Router } from "effect/ui"
+import { BrowserHost, BrowserRouter } from "effect/ui/html"
 import { Effect, Layer } from "effect"
 import type * as Deck from "../Deck.ts"
 import { CheckSession, Presenter, SignOut } from "./Presenter.ts"

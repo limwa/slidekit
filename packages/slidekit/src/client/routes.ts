@@ -1,4 +1,4 @@
-import { Route } from "@effect/ui"
+import { Route } from "effect/ui"
 import * as Position from "../Position.ts"
 
 /** Every hash is one route: its rest is a position's route path, which `Position.parse` reads or falls back on. */

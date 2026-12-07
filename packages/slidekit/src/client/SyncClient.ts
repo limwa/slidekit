@@ -1,4 +1,4 @@
-import { Command } from "@effect/ui"
+import { Command } from "effect/ui"
 import { Context, Effect, Layer, Option, Queue, Schedule, Schema, Stream, SubscriptionRef } from "effect"
 import * as Socket from "effect/socket/Socket"
 import type * as Position from "../Position.ts"

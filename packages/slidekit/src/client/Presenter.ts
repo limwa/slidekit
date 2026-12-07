@@ -1,5 +1,5 @@
-import { Command, Head, Mount, Router, Subscription, UiSchema } from "@effect/ui"
-import { Html, HtmlSubscription } from "@effect/ui/html"
+import { Command, Head, Mount, Router, Subscription, UiSchema } from "effect/ui"
+import { Html, HtmlSubscription } from "effect/ui/html"
 import { Effect, Schema, Stream } from "effect"
 import * as Deck from "../Deck.ts"
 import * as Position from "../Position.ts"

@@ -1,5 +1,5 @@
-import { Component, Router } from "@effect/ui"
-import { Story } from "@effect/ui/testing"
+import { Component, Router } from "effect/ui"
+import { Story } from "effect/ui/testing"
 import { describe, expect, it } from "@effect/vitest"
 import { Effect } from "effect"
 import * as Deck from "../Deck.ts"
@@ -39,7 +39,7 @@ const presenting = (position = at(0, 0)) => Effect.map(start(position), (s) => c
 const routed = (s: Steps, position: Position.Position) => {
   const replace = Router.replace(ViewerRoute, routeOf(position))
   return s.expectExact(replace).resolve(replace, "navigated").subscription(
-    "@effect/ui/Router",
+    "effect/ui/Router",
     PresenterMessage.ChangedRoute({ route: routeOf(position) })
   )
 }

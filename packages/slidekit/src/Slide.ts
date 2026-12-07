@@ -1,5 +1,5 @@
-import type { View as UiView } from "@effect/ui"
-import type { Html } from "@effect/ui/html"
+import type { View as UiView } from "effect/ui"
+import type { Html } from "effect/ui/html"
 
 export interface Context {
   readonly step: number

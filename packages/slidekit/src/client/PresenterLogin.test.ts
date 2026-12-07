@@ -1,4 +1,4 @@
-import { HtmlLocator, HtmlScene } from "@effect/ui/html/testing"
+import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { describe, expect, it } from "@effect/vitest"
 import { Effect, Redacted } from "effect"
 import { failureMessage, PresenterLogin, PresenterLoginEvents, PresenterLoginMessage, SignIn } from "./PresenterLogin.ts"

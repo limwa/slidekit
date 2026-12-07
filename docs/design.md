@@ -24,7 +24,7 @@ Effect runs on every layer.
 | --- | --- |
 | Runtime and package manager | Bun only. Node is not supported. |
 | Core library | `effect` v4 |
-| View layer | Effect UI (`@effect/ui`) |
+| View layer | Effect UI (`effect/ui`) |
 | Styles | Tailwind v4 through `@tailwindcss/vite` |
 | Infrastructure and deploy | Alchemy v2 (`alchemy`, `@alchemy.run/cloudflare`) |
 | CLI | `effect/cli` |

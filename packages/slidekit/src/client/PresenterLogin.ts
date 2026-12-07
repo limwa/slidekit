@@ -1,5 +1,5 @@
-import { Command, UiSchema, Validation } from "@effect/ui"
-import { Html } from "@effect/ui/html"
+import { Command, UiSchema, Validation } from "effect/ui"
+import { Html } from "effect/ui/html"
 import { Effect, Option, Redacted, Schema } from "effect"
 import * as Code from "../auth/Code.ts"
 

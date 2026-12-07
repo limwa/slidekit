@@ -1,4 +1,4 @@
-import { Mount } from "@effect/ui"
+import { Mount } from "effect/ui"
 import { Effect, Queue, Schema, Stream } from "effect"
 
 /** Keeps `--slidekit-scale` on the node at the largest scale that fits a `width` by `height` canvas in its content box. */

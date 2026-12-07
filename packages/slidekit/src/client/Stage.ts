@@ -1,4 +1,4 @@
-import type { Html } from "@effect/ui/html"
+import type { Html } from "effect/ui/html"
 import * as Deck from "../Deck.ts"
 import type * as Position from "../Position.ts"
 import { FitCanvas } from "./gestures.ts"

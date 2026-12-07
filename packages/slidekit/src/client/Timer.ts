@@ -1,5 +1,5 @@
-import { Subscription, UiSchema } from "@effect/ui"
-import { Html } from "@effect/ui/html"
+import { Subscription, UiSchema } from "effect/ui"
+import { Html } from "effect/ui/html"
 import { Clock, Schedule, Schema, Stream } from "effect"
 
 /** `startedAt` is `null` from a mount or a reset until the clock's first reading. */

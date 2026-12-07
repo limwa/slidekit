@@ -1,5 +1,5 @@
-import { Component, Router } from "@effect/ui"
-import { Story } from "@effect/ui/testing"
+import { Component, Router } from "effect/ui"
+import { Story } from "effect/ui/testing"
 import { describe, expect, it } from "@effect/vitest"
 import { Effect } from "effect"
 import * as Deck from "../Deck.ts"
@@ -32,7 +32,7 @@ type Steps = Effect.Success<ReturnType<typeof start>>
 const routed = (s: Steps, position: Position.Position) => {
   const replace = Router.replace(ViewerRoute, routeOf(position))
   return s.expectExact(replace).resolve(replace, "navigated").subscription(
-    "@effect/ui/Router",
+    "effect/ui/Router",
     ViewerMessage.ChangedRoute({ route: routeOf(position) })
   )
 }
@@ -68,9 +68,9 @@ describe("Viewer sync", () => {
       const second = Router.replace(ViewerRoute, routeOf(at(1, 0)))
       s.expectExact(second).keepPending(second)
       // The first follow's route change arrives after the second State.
-      s.subscription("@effect/ui/Router", ViewerMessage.ChangedRoute({ route: routeOf(at(0, 1)) }))
+      s.subscription("effect/ui/Router", ViewerMessage.ChangedRoute({ route: routeOf(at(0, 1)) }))
       expect(s.model.mode._tag).toBe("Following")
-      s.resolve(second, "navigated").subscription("@effect/ui/Router", ViewerMessage.ChangedRoute({ route: routeOf(at(1, 0)) }))
+      s.resolve(second, "navigated").subscription("effect/ui/Router", ViewerMessage.ChangedRoute({ route: routeOf(at(1, 0)) }))
       expect(s.model.mode._tag).toBe("Following")
       expect(shown(s)).toEqual(at(1, 0))
     }).pipe(Effect.scoped))
